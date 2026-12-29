@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCare | Submit Complaint</title>
+    <link rel="stylesheet" href="assets/css/complaint.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus<span>Care.</span></h2>
+        <a href="dashboard.html" class="back-btn">← Dashboard</a>
+    </nav>
+
+    <main class="complaint-container">
+
+        <section class="page-heading">
+            <span>STUDENT SUPPORT PORTAL</span>
+            <h1>Submit a Complaint 📝</h1>
+            <p>Your voice matters. Help us make our campus better.</p>
+        </section>
+
+        <section class="complaint-card">
+
+            <form id="complaintForm">
+
+                <label for="complaintTitle">Complaint Title</label>
+                <input type="text" id="complaintTitle"
+                    placeholder="Enter complaint title" required maxlength="100">
+
+                <label for="category">Complaint Category</label>
+                <select id="category" required>
+                    <option value="">Select Category</option>
+                    <option>Infrastructure</option>
+                    <option>Hostel</option>
+                    <option>Food and Canteen</option>
+                    <option>Transport</option>
+                    <option>Library</option>
+                    <option>Faculty and Academics</option>
+                    <option>Electrical and Water</option>
+                    <option>Cleanliness</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="priority">Complaint Priority</label>
+                <select id="priority" required>
+                    <option value="">Select Priority</option>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                    <option value="Emergency">Emergency</option>
+                </select>
+
+                <label for="description">Complaint Description</label>
+                <textarea id="description"
+                    placeholder="Explain your problem in detail..."
+                    rows="6" required maxlength="1500"></textarea>
+
+                <div class="anonymous-option">
+                    <input type="checkbox" id="anonymous">
+                    <label for="anonymous">
+                        Submit this complaint anonymously
+                    </label>
+                </div>
+
+                <p class="privacy-note">
+                    Your complaint will be stored in your browser demo.
+                    Anonymous mode hides your name in the complaint display.
+                </p>
+
+                <button type="submit" class="submit-btn">
+                    Submit Complaint →
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+
+            <div id="successBox" class="success-box hidden">
+                <div class="success-icon">✅</div>
+                <h2>Complaint Submitted!</h2>
+                <p>Your complaint has been recorded successfully.</p>
+
+                <div class="tracking-box">
+                    <span>Your Tracking ID</span>
+                    <h3 id="trackingId"></h3>
+                </div>
+
+                <a href="dashboard.html" class="dashboard-btn">
+                    Go to Dashboard
+                </a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        © 2026 CampusCare. Your Campus, Your Voice.
+    </footer>
+
+    <script src="assets/js/complaint.js"></script>
+</body>
+</html>

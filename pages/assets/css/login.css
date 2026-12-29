@@ -1,0 +1,173 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e0f2fe, #dbeafe, #eef2ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+}
+
+.brand {
+    margin-bottom: 25px;
+}
+
+.brand h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #172554;
+}
+
+.brand h1 span {
+    color: #2563eb;
+}
+
+.brand p {
+    color: #64748b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.form-box {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 15px 45px rgba(30, 64, 175, 0.12);
+    text-align: left;
+}
+
+.tabs {
+    display: flex;
+    background: #eff6ff;
+    padding: 5px;
+    border-radius: 12px;
+    margin-bottom: 28px;
+}
+
+.tabs button {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    border-radius: 9px;
+    background: transparent;
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.tabs button.active {
+    background: #2563eb;
+    color: white;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+form h2 {
+    color: #172554;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+form > p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-bottom: 22px;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin: 15px 0 7px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dbeafe;
+    border-radius: 10px;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    background: #f8fafc;
+    transition: 0.3s;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #2563eb;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.25);
+}
+
+.hidden {
+    display: none;
+}
+
+#message {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: 18px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 22px;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .form-box {
+        padding: 24px 20px;
+    }
+
+    .brand h1 {
+        font-size: 30px;
+    }
+}

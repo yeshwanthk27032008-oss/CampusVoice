@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CampusCare | Student Dashboard</title>
+    <link rel="stylesheet" href="assets/css/dashboard.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Campus<span>Care.</span></h2>
+        <div class="nav-right">
+            <span id="navStudentName">Student</span>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p>STUDENT PORTAL</p>
+                <h1>Welcome back, <span id="studentName">Student</span>! 👋</h1>
+                <p>Manage your campus experience from one place.</p>
+            </div>
+            <div class="student-avatar">🎓</div>
+        </section>
+
+        <section class="profile-card">
+            <h2>My Student Details</h2>
+            <div class="profile-details">
+                <p><strong>Register Number:</strong> <span id="studentRegNo">-</span></p>
+                <p><strong>Email:</strong> <span id="studentEmail">-</span></p>
+                <p><strong>Department:</strong> <span id="studentDepartment">-</span></p>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <div class="stat-icon">📋</div>
+                <h3 id="totalComplaints">0</h3>
+                <p>Total Complaints</p>
+            </div>
+
+            <div class="stat-card pending">
+                <div class="stat-icon">⏳</div>
+                <h3 id="pendingComplaints">0</h3>
+                <p>Pending</p>
+            </div>
+
+            <div class="stat-card resolved">
+                <div class="stat-icon">✅</div>
+                <h3 id="resolvedComplaints">0</h3>
+                <p>Resolved</p>
+            </div>
+        </section>
+
+        <section class="quick-actions">
+            <h2>Quick Actions</h2>
+            <div class="action-grid">
+
+                <a href="complaint.html" class="action-card">
+                    <span>📝</span>
+                    <h3>Submit Complaint</h3>
+                    <p>Report a campus issue.</p>
+                </a>
+
+                <a href="#complaintList" class="action-card">
+                    <span>🔍</span>
+                    <h3>Track Complaint</h3>
+                    <p>Check your complaint status.</p>
+                </a>
+
+                <a href="../index.html" class="action-card">
+                    <span>🏠</span>
+                    <h3>Home</h3>
+                    <p>Return to the main website.</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="complaints-section">
+            <h2>My Recent Complaints</h2>
+
+            <div id="complaintList">
+                <p class="empty-message">No complaints submitted yet.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 CampusCare. Your Campus, Your Voice.</p>
+    </footer>
+
+    <script src="assets/js/dashboard.js"></script>
+</body>
+</html>
